@@ -4,6 +4,8 @@ The karazuri color theme for [Obsidian](https://obsidian.md).
 
 [View the palette](https://karazuri.github.io/palette/)
 
+![karazuri in Obsidian, Umi on the left and Kami on the right](screenshot.png)
+
 It follows Obsidian's light and dark setting. Dark mode uses Umi by default and can use Yoru instead. Light mode uses Kami. The theme changes colors only, so Obsidian's layout, fonts and spacing stay the same.
 
 ## Variants
